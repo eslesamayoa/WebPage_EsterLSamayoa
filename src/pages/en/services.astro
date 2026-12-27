@@ -36,9 +36,9 @@ const planes = [
   {
     nombre: 'STARTER',
     precio: '$150',
-    sufijo: '/ piece',
+    sufijo: '/ month',
     destacado: false,
-    idealPara: 'Bloggers, coaches and podcasters just starting to repurpose content',
+    idealPara: 'Podcasters and bloggers just starting to repurpose content',
     filas: [
       ['Pinterest Pins', '5 pins (image + copy)'],
       ['Social captions', '3 (Instagram / LinkedIn)'],
@@ -52,9 +52,9 @@ const planes = [
   {
     nombre: 'GROWTH',
     precio: '$200',
-    sufijo: '/ piece',
+    sufijo: '/ month',
     destacado: true,
-    idealPara: 'Bloggers and creators who publish regularly and want multichannel presence',
+    idealPara: 'Podcasters and bloggers who publish regularly and want a multichannel presence',
     filas: [
       ['Pinterest Pins', '8 pins optimized with keywords'],
       ['Social captions', '5 (Instagram / LinkedIn / X)'],
@@ -68,9 +68,9 @@ const planes = [
   {
     nombre: 'FULL REPURPOSING',
     precio: '$250',
-    sufijo: '/ piece',
+    sufijo: '/ month',
     destacado: false,
-    idealPara: 'Established brands wanting maximum visibility for every piece of content',
+    idealPara: 'Established podcasts and blogs that want more from their content',
     filas: [
       ['Pinterest Pins', '12 optimized pins + board suggestion'],
       ['Social captions', 'Full package, IG carousel + captions, LinkedIn post, X thread'],
@@ -111,7 +111,7 @@ const herramientas = [
 const herramientasLoop = [...herramientas, ...herramientas];
 ---
 
-<BaseLayout lang="en" title="Esther Levy Services" path="en/services" altPath="servicios">
+<BaseLayout lang="en" title="Pinterest Services for Podcasters & Bloggers | Esther L. Samayoa" path="en/services" altPath="servicios">
   <Header lang="en" altHref={`${base}servicios`} />
 
   <main>
@@ -158,7 +158,7 @@ const herramientasLoop = [...herramientas, ...herramientas];
     <section class="precios-section reveal">
       <div class="section-inner">
         <h2>Content Repurposing — Packages & Pricing</h2>
-        <p class="precios-subtitulo">Price per piece of content (one off)</p>
+        <p class="precios-subtitulo">Monthly packages</p>
         <div class="precios-grid">
           {planes.map(({ nombre, precio, sufijo, destacado, idealPara, filas }) => (
             <div class="precio-card reveal-card">
@@ -181,7 +181,7 @@ const herramientasLoop = [...herramientas, ...herramientas];
           ))}
         </div>
         <p class="precios-footnote">
-          Recurring or monthly packages available on request. Prices in USD. Communication via Upwork or Telegram, no calls.
+          Prices in USD. Communication via Upwork or Telegram, no calls.
         </p>
       </div>
     </section>
