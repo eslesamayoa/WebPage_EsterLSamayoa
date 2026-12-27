@@ -36,9 +36,9 @@ const planes = [
   {
     nombre: 'STARTER',
     precio: '$150',
-    sufijo: '/ pieza',
+    sufijo: '/ mes',
     destacado: false,
-    idealPara: 'Bloggers, coaches y podcasters que recién empiezan a repurposear contenido',
+    idealPara: 'Podcasters y bloggers que recién empiezan a repurposear contenido',
     filas: [
       ['Pines de Pinterest', '5 pines (imagen + copy)'],
       ['Captions sociales', '3 (Instagram / LinkedIn)'],
@@ -52,9 +52,9 @@ const planes = [
   {
     nombre: 'GROWTH',
     precio: '$200',
-    sufijo: '/ pieza',
+    sufijo: '/ mes',
     destacado: true,
-    idealPara: 'Bloggers y creadores que publican contenido regularmente y quieren presencia multicanal',
+    idealPara: 'Podcasters y bloggers que publican contenido regularmente y quieren presencia multicanal',
     filas: [
       ['Pines de Pinterest', '8 pines optimizados con keywords'],
       ['Captions sociales', '5 (Instagram / LinkedIn / X)'],
@@ -68,9 +68,9 @@ const planes = [
   {
     nombre: 'FULL REPURPOSING',
     precio: '$250',
-    sufijo: '/ pieza',
+    sufijo: '/ mes',
     destacado: false,
-    idealPara: 'Marcas establecidas que quieren máxima visibilidad de cada pieza de contenido',
+    idealPara: 'Podcasts y blogs establecidos que quieren sacar más de su contenido',
     filas: [
       ['Pines de Pinterest', '12 pines optimizados + sugerencia de tablero'],
       ['Captions sociales', 'Paquete completo, carrusel IG + captions, post LinkedIn, hilo de X'],
@@ -111,7 +111,7 @@ const herramientas = [
 const herramientasLoop = [...herramientas, ...herramientas];
 ---
 
-<BaseLayout lang="es" title="Servicios de Esther Levy" path="servicios" altPath="en/services">
+<BaseLayout lang="es" title="Servicios de Pinterest para Podcasters y Bloggers | Esther L. Samayoa" path="servicios" altPath="en/services">
   <Header lang="es" altHref={`${base}en/services`} />
 
   <main>
@@ -158,7 +158,7 @@ const herramientasLoop = [...herramientas, ...herramientas];
     <section class="precios-section reveal">
       <div class="section-inner">
         <h2>Content Repurposing — Paquetes y Precios</h2>
-        <p class="precios-subtitulo">Precio por pieza de contenido (one off)</p>
+        <p class="precios-subtitulo">Paquetes mensuales</p>
         <div class="precios-grid">
           {planes.map(({ nombre, precio, sufijo, destacado, idealPara, filas }) => (
             <div class="precio-card reveal-card">
@@ -181,7 +181,7 @@ const herramientasLoop = [...herramientas, ...herramientas];
           ))}
         </div>
         <p class="precios-footnote">
-          Paquetes recurrentes o mensuales disponibles bajo pedido. Precios en USD. Comunicación vía Upwork o Telegram, sin llamadas.
+          Precios en USD. Comunicación vía Upwork o Telegram, sin llamadas.
         </p>
       </div>
     </section>
